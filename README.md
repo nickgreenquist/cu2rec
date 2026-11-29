@@ -2,10 +2,6 @@
 
 cu2rec is a Matrix Factorization library designed to accelerate training Recommender Systems models using GPUs in CUDA. It implements Parallel Stochastic Gradient Descent for training the matrix factorization model.
 
-## Paper
-
-This is the code for [GPU Accelerated Matrix Factorization for Recommender Systems](https://ieeexplore.ieee.org/abstract/document/9403110) (Doruk Kilitcioglu, Nicholas Greenquist, Mohamed Zahran and Anasse Bari), ICBDA 2021.
-
 ## Data
 The input data should be a CSV file in the form of `userId,itemId,rating` and should have an header. If the user ids and the item ids are not sequential, run `python preprocessing/map_items.py <ratings_file>` to convert the user ids and item ids into sequential integers, starting with 1.
 
